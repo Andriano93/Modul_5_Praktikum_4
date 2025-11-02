@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.dinkes.heri.threadexample1"
+    namespace = "com.example.andriano.threadexample1"
     compileSdk = 36
 
     buildFeatures {
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.dinkes.heri.threadexample1"
+        applicationId = "com.example.andriano.threadexample1"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

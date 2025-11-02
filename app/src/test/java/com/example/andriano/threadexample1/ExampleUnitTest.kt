@@ -1,4 +1,4 @@
-package com.dinkes.heri.threadexample1
+package com.example.andriano.threadexample1
 
 import org.junit.Test
 
